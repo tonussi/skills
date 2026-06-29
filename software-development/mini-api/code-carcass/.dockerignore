@@ -1,0 +1,8 @@
+node_modules/
+npm-debug.log
+.env
+.hermes/
+# Allow Hermes config files copied by `make build`
+!.hermes.env
+!.hermes_history
+!.hermes_skill_interactive-cli-automation
